@@ -1,8 +1,8 @@
 {
   "name": "Kōrero Tahi",
   "short_name": "Kōrero Tahi",
-  "description": "Te reo at the kōhanga door, practised together.",
-  "start_url": "./#/arrival/carnival",
+  "description": "Kōrero tahi i te reo.",
+  "start_url": "./#/panui/kakano",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f6f4ef",

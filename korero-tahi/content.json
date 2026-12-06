@@ -1,37 +1,81 @@
 {
-  "version": 1,
-  "kohanga": "Pūtiki",
-  "scene": {
-    "id": "arrival",
-    "title": "Tae mai ki te kōhanga",
-    "situation": "Morning drop-off at the door. Shoes off, bag away, and a quick word about the pānui before the matua leaves.",
-    "arrival": [
-      { "id": "a1", "speaker": "kaiako", "listener": "mokopuna", "reo": "Mōrena! Tangohia ō hū. Kuhua tō pēke ki tō kāpata.", "meaning": "Morning! Take off your shoes. Put your bag in your cubby.", "cue": "Greet them. Shoes off, bag into the cubby.", "icon": "👋👟🎒", "status": "draft" },
-      { "id": "a2", "speaker": "kaiako", "listener": "mokopuna", "reo": "Kei hea tō pēke?", "meaning": "Where's your bag?", "cue": "Ask where their bag is.", "icon": "❓🎒", "status": "draft" },
-      { "id": "a3", "speaker": "mokopuna", "listener": "kaiako", "reo": "Kei roto i te kāpata.", "meaning": "It's in the cubby.", "cue": "Say it's in the cubby, and point to it.", "icon": "👉🗄️", "status": "draft", "action": "Point to the real cubby." }
-    ],
-    "stretch": { "id": "s1", "replaces": "a1", "speaker": "kaiako", "listener": "mokopuna", "reo": "Mōrena! Tangohia ō hū, kātahi ka kuhu i tō pēke ki tō kāpata.", "meaning": "Morning! Take off your shoes, then put your bag in your cubby.", "cue": "Greet them. Shoes off, THEN bag away (kātahi ka).", "icon": "👋👟➡️🎒", "status": "draft" }
+  "version": 2,
+  "title": "Kōrero Tahi",
+  "horopaki": { "id": "panui", "ingoa": "Pānui", "icon": "📣" },
+  "roles": {
+    "a": { "ingoa": "Kaituku", "icon": "📣" },
+    "b": { "ingoa": "Kaiwhiwhi", "icon": "🙋" }
   },
-  "panui": [
+  "slots": {
+    "kaupapa": [
+      { "reo": "hui ā-whānau", "pic": "👨‍👩‍👧" },
+      { "reo": "wānanga", "pic": "📚" },
+      { "reo": "hākari", "pic": "🍗" },
+      { "reo": "kapa haka", "pic": "🎤" },
+      { "reo": "hākinakina", "pic": "⚽" }
+    ],
+    "ra": [
+      { "reo": "Rāhina", "pic": "📅1" },
+      { "reo": "Rātū", "pic": "📅2" },
+      { "reo": "Rāapa", "pic": "📅3" },
+      { "reo": "Rāpare", "pic": "📅4" },
+      { "reo": "Rāmere", "pic": "📅5" },
+      { "reo": "Rāhoroi", "pic": "📅6" },
+      { "reo": "Rātapu", "pic": "📅7" }
+    ],
+    "wahi": [
+      { "reo": "marae", "pic": "🛖" },
+      { "reo": "kura", "pic": "🏫" },
+      { "reo": "whare", "pic": "🏡" },
+      { "reo": "papa tākaro", "pic": "🏞️" },
+      { "reo": "hōro", "pic": "🏛️" }
+    ],
+    "wa": [
+      { "reo": "whitu", "pic": "🕖" },
+      { "reo": "waru", "pic": "🕗" },
+      { "reo": "iwa", "pic": "🕘" },
+      { "reo": "tekau", "pic": "🕙" },
+      { "reo": "tahi", "pic": "🕐" }
+    ],
+    "mea": [
+      { "reo": "kai", "pic": "🍽️" },
+      { "reo": "kākahu mahana", "pic": "🧥" },
+      { "reo": "pukapuka", "pic": "📖" },
+      { "reo": "ipu wai", "pic": "💧" },
+      { "reo": "pene", "pic": "✏️" }
+    ],
+    "take": [
+      { "reo": "kei te mahi au", "pic": "💼" },
+      { "reo": "kei te māuiui au", "pic": "🤒" },
+      { "reo": "kei tawhiti au", "pic": "🚗" },
+      { "reo": "kei te tiaki tamariki au", "pic": "👶" }
+    ]
+  },
+  "seed": { "kaupapa": "hui ā-whānau", "ra": "Rāmere", "wahi": "marae", "wa": "iwa", "mea": "kai", "take": "kei te mahi au" },
+  "levels": [
     {
-      "id": "carnival",
-      "title": "Pūtiki Mokopuna Carnival",
-      "summary": ["Friday 18 December 2026, 9 am – 1 pm", "Usual enrolled hours. Arrive by 9 am.", "Bring a carnival-themed plate to share for morning tea."],
+      "id": "kakano", "ingoa": "Kākano", "icon": "🌱",
       "lines": [
-        { "id": "c1", "speaker": "kaiako", "listener": "matua", "reo": "Hei te Paraire te kaupapa whakangahau mā ngā mokopuna.", "meaning": "The mokopuna carnival is on Friday.", "cue": "Tell them the carnival is on Friday.", "icon": "🎪📅", "status": "draft" },
-        { "id": "c2", "speaker": "kaiako", "listener": "matua", "reo": "Kia tae mai i mua i te iwa karaka.", "meaning": "Please arrive before nine.", "cue": "Ask them to arrive before 9.", "icon": "🕘", "status": "draft", "note": "Needs the kaiako's own wording." },
-        { "id": "c3", "speaker": "matua", "listener": "kaiako", "reo": "Me mau mai he kai?", "meaning": "Should we bring food?", "cue": "Ask if you should bring food.", "icon": "❓🍽️", "status": "draft" },
-        { "id": "c4", "speaker": "kaiako", "listener": "matua", "reo": "Āe, mauria mai he pereti kai hei tiritiri mō te kai iti o te ata.", "meaning": "Yes, bring a plate of food to share for morning tea.", "cue": "Yes. Bring a plate to share for morning tea.", "icon": "✅🍽️☀️", "status": "draft" }
+        { "id": "k1", "speaker": "a", "reo": "He {kaupapa} ā te {ra}.", "frame": "He ▢ ā te ▢.", "icon": "📣", "status": "draft" },
+        { "id": "k2", "speaker": "b", "reo": "Hei hea?", "frame": "Hei hea?", "icon": "📍❓", "status": "draft" },
+        { "id": "k3", "speaker": "a", "reo": "Hei te {wahi}.", "frame": "Hei te ▢.", "icon": "📍", "status": "draft" },
+        { "id": "k4", "speaker": "b", "reo": "Hei te hia karaka?", "frame": "Hei te hia karaka?", "icon": "🕐❓", "status": "draft" },
+        { "id": "k5", "speaker": "a", "reo": "Hei te {wa} karaka.", "frame": "Hei te ▢ karaka.", "icon": "", "status": "draft" },
+        { "id": "k6", "speaker": "b", "reo": "Me mau mai he aha?", "frame": "Me mau mai he aha?", "icon": "🎒❓", "status": "draft" },
+        { "id": "k7", "speaker": "a", "reo": "Me mau mai he {mea}.", "frame": "Me mau mai he ▢.", "icon": "🎒", "status": "draft" },
+        { "id": "k8", "speaker": "b", "reo": "Kāore au e tae atu.", "frame": "Kāore au e ▢.", "icon": "🙅", "status": "draft" },
+        { "id": "k9", "speaker": "a", "reo": "Kei te pai.", "frame": "Kei te pai.", "icon": "👍", "status": "draft" }
       ]
     },
     {
-      "id": "hui",
-      "title": "Hui ā-whānau",
-      "summary": ["Whānau hui. Date and time from the pānui.", "Can't come? Send your apologies."],
+      "id": "pihinga", "ingoa": "Pihinga", "icon": "🌿",
       "lines": [
-        { "id": "h1", "speaker": "kaiako", "listener": "matua", "reo": "Ā tērā wiki te hui ā-whānau.", "meaning": "The whānau hui is next week.", "cue": "Tell them the whānau hui is next week.", "icon": "👨‍👩‍👧📅", "status": "draft", "note": "Swap in the real day from the pānui." },
-        { "id": "h2", "speaker": "matua", "listener": "kaiako", "reo": "Aroha mai, kāore au e tae atu.", "meaning": "Sorry, I can't make it.", "cue": "Say sorry, you can't make it.", "icon": "🙏❌", "status": "draft" },
-        { "id": "h3", "speaker": "kaiako", "listener": "matua", "reo": "Kei te pai. Tukuna mai ō koutou whakapaha.", "meaning": "That's okay. Send in your apologies.", "cue": "That's fine. Ask them to send their apologies.", "icon": "👍✉️", "status": "draft", "note": "Built from the kōhanga's own pānui phrase." }
+        { "id": "p1", "speaker": "a", "reo": "Ā te {ra} te {kaupapa}, hei te {wahi}.", "frame": "Ā te ▢ te ▢, hei te ▢.", "icon": "📣", "status": "draft" },
+        { "id": "p2", "speaker": "b", "reo": "Hei te hia karaka te tīmatanga?", "frame": "Hei te hia karaka te ▢?", "icon": "🕐❓", "status": "draft" },
+        { "id": "p3", "speaker": "a", "reo": "Hei te {wa} karaka. Me mau mai he {mea} hei tiritiri.", "frame": "Hei te ▢ karaka. Me mau mai he ▢ hei ▢.", "icon": "🎒", "status": "draft" },
+        { "id": "p4", "speaker": "b", "reo": "Aroha mai, kāore au e tae atu, nā te mea {take}.", "frame": "Aroha mai, kāore au e ▢, nā te mea ▢.", "icon": "🙏🙅", "status": "draft" },
+        { "id": "p5", "speaker": "a", "reo": "Kei te pai. Tukuna mai ō whakapaha.", "frame": "Kei te pai. Tukuna mai ō ▢.", "icon": "👍✉️", "status": "draft", "note": "Nā te pānui a te kōhanga" },
+        { "id": "p6", "speaker": "b", "reo": "Ka pai, ka kite anō!", "frame": "Ka pai, ka kite ▢!", "icon": "👋", "status": "draft" }
       ]
     }
   ]

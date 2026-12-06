@@ -1,5 +1,5 @@
 // Kōrero Tahi service worker: app shell offline, content + audio fresh when online.
-const CACHE = 'korero-tahi-v1';
+const CACHE = 'korero-tahi-v2';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './content.json',
   'https://unpkg.com/react@18.3.1/umd/react.production.min.js', 'https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
